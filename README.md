@@ -17,6 +17,7 @@ This is part of a 15-week learning plan (Dec 2026 to Mar 2027) that goes from co
 | 1 | [Softmax regression with L2](phase1/softmax_regression.py) | Gradient check, worst relative error 1.1e-10 | 95.0% test accuracy on scikit-learn digits (loss 2.303 to 0.305 in 300 steps) |
 | 1 | [Gradient boosting regressor](phase1/gradient_boosting.py) | Best split matches a hand-worked example; training MSE falls every round | Test MSE 4076.7 vs scikit-learn's 4072.0 on the diabetes dataset (ratio 1.001; 100 trees, depth 3, learning rate 0.1) |
 | 1 | [PCA via SVD and k-means](phase1/pca_kmeans.py) | PCA ratios and components match scikit-learn (largest component difference 3.5e-15, up to sign); k-means cost never rises | Digits: 10 components keep 73.8% of variance (rebuild MSE 4.91). Iris k=3, k-means++ best of 10: cost 78.851, same as scikit-learn |
+| 1 | [Kaggle tabular end to end](phase1/kaggle_attrition.ipynb) | Stratified 5-fold CV with all preprocessing inside the folds; model chosen by CV, not by public score | Playground S6E12 employee attrition: LightGBM CV AUC 0.8348, public leaderboard 0.83637 (logistic regression 0.8309, random forest 0.8282, XGBoost 0.8346) |
 
 More builds will be added as they are finished: micrograd, a GPT trained from scratch, and others.
 
@@ -35,4 +36,5 @@ Each file prints its own checks, so you can see it working.
 
 - `softmax_regression.py`: stable softmax (row max subtracted), cross-entropy loss with an L2 penalty, the gradient `X.T @ (P - Y) / n + lam * W`, and plain gradient descent.
 - `gradient_boosting.py`: regression trees grown by trying every cut point on every feature, then boosting: each tree is fitted to the residuals `y - F` (the negative gradient of squared error) and added with a learning rate.
+- `kaggle_attrition.ipynb`: a leak-free scikit-learn pipeline (imputing, scaling and encoding inside each fold), stratified 5-fold CV, logistic regression, random forest, histogram gradient boosting, XGBoost and LightGBM grids, and the final refit on all rows. The model is picked by CV score, and the public score only confirms it.
 - `pca_kmeans.py`: PCA from the SVD of the centred data (variance along each direction = S**2 / n), projection and rebuild; k-means as assign-to-nearest then move-to-mean, k-means++ starts, and best of several runs. Includes a bad start that gets stuck at cost 101 when 1.5 is possible.
