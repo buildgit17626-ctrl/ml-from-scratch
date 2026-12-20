@@ -21,6 +21,14 @@ This is part of a 15-week learning plan (Dec 2026 to Mar 2027) that goes from co
 
 More builds will be added as they are finished: micrograd, a GPT trained from scratch, and others.
 
+## Inventions
+
+Each phase ends with an invention sprint: find a failure in my own build, measure its cause, design a change aimed at that cause, predict the result, then test it against the strongest baseline. Negative results count.
+
+| Phase | Sprint | Result |
+|---|---|---|
+| 1 | [Boosting on noisy labels](inventions/01-noisy-label-boosting/) | Persistence-tightened clipping cuts test RMSE 37–52% vs plain boosting at 20% bad labels, but tuned Huber still beats it by 5–16%. Neighbour-relative clipping was the only method that kept a real rare group intact (pocket error 5.2 vs 13.6 for Huber). |
+
 ## Run
 
 ```bash
