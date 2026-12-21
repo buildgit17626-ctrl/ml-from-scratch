@@ -1,10 +1,10 @@
 # ml-from-scratch
 
-Machine learning models written by hand in NumPy, one at a time, before I use the library version.
+Machine learning models written by hand, one at a time, before I use the library version.
 
 Each build has three rules:
 
-1. No ML library for the model itself. NumPy only (scikit-learn is used just to load data and compare).
+1. The core idea of each build is written by hand. Other libraries (scikit-learn, PyTorch and others) are allowed for the rest, such as loading data, weak learners in experiments, and comparisons. Each file says which parts come from a library.
 2. Every gradient is checked against a numerical estimate (centred finite differences) before training.
 3. Every result is reported on a held-out test set, with the numbers in this README.
 

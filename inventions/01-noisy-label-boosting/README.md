@@ -46,4 +46,4 @@ python idea4.py
 python idea5.py
 ```
 
-**Note on the repo's NumPy-only rule.** This is experiment code, not a from-scratch build. The boosting loop, losses and flag rules are NumPy, but the weak learner is scikit-learn's depth-3 `DecisionTreeRegressor` (and `NearestNeighbors` for the neighbour lists), because these experiments fit about 2,000 models. The plain loop matches scikit-learn's `GradientBoostingRegressor` (test RMSE 1.348 vs 1.350). The from-scratch tree is in [`phase1/gradient_boosting.py`](../../phase1/gradient_boosting.py).
+**Library parts.** The boosting loop, losses and flag rules are written by hand in NumPy. The weak learner is scikit-learn's depth-3 `DecisionTreeRegressor`, and `NearestNeighbors` builds the neighbour lists, because these experiments fit about 2,000 models. The plain loop matches scikit-learn's `GradientBoostingRegressor` (test RMSE 1.348 vs 1.350). The from-scratch tree is in [`phase1/gradient_boosting.py`](../../phase1/gradient_boosting.py).
