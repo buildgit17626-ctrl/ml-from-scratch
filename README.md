@@ -36,6 +36,7 @@ Small, quick experiments on language models. These are separate from the hand-wr
 | Pilot | Question | Result |
 |---|---|---|
 | [Instruction fade](pilots/instruction-fade/) | Does a small model forget an early rule suddenly? | A yes/no score halves between 6 and 12 unrelated exchanges (39/40 to 19/40), but the underlying probability slides from 0.66 to 0.45 and never reaches the no-rule level of about 0 |
+| [One-word trap](pilots/time-word-trap/) | Why did a model answer with a timestamp when the right fact was in its note? | The word "time" looks like the trigger: 20/20 correct with "meeting style", 12/20 with "meeting time", same notes |
 | [Hidden states and failures](pilots/hidden-state-failures/) | Do a model's hidden states show why its code fails? | No evidence of it: a control using only the task prompt predicted failure just as well (AUC 0.68 both) |
 
 ## Run

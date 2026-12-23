@@ -1,0 +1,38 @@
+{
+ "original": {
+  "correct": 16,
+  "timestamp": 3,
+  "other wrong": 1
+ },
+ "meeting time": {
+  "correct": 12,
+  "timestamp": 8
+ },
+ "meeting style": {
+  "correct": 20
+ },
+ "meeting place": {
+  "correct": 18,
+  "other wrong": 2
+ },
+ "drink time": {
+  "correct": 14,
+  "timestamp": 3,
+  "other wrong": 3
+ },
+ "drink style": {
+  "correct": 18,
+  "other wrong": 2
+ },
+ "exercise time": {
+  "correct": 9,
+  "other wrong": 11
+ },
+ "exercise style": {
+  "correct": 20
+ },
+ "meeting time, no timestamps": {
+  "correct": 10,
+  "other wrong": 10
+ }
+}

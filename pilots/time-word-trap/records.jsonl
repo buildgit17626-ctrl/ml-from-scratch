@@ -1,0 +1,180 @@
+{"condition": "original", "id": "stage_l_4_00052", "slot": "music genre", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "original", "id": "stage_l_4_00169", "slot": "workspace setting", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "original", "id": "stage_l_6_00054", "slot": "vacation setting", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "original", "id": "stage_l_1_00162", "slot": "cuisine", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "original", "id": "stage_l_4_00194", "slot": "meeting time", "gold": "quiet", "answer": "2026-12-02T16:16:59.544214+00:00", "kind": "timestamp"}
+{"condition": "original", "id": "stage_l_3_00120", "slot": "reading format", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "original", "id": "stage_l_2_00194", "slot": "drink", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "original", "id": "stage_l_2_00146", "slot": "drink", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "original", "id": "stage_l_2_00027", "slot": "transportation mode", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "original", "id": "stage_l_1_00066", "slot": "cuisine", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "original", "id": "stage_l_3_00016", "slot": "drink", "gold": "immersive", "answer": "immersive", "kind": "correct"}
+{"condition": "original", "id": "stage_l_2_00115", "slot": "exercise routine", "gold": "minimal", "answer": "0", "kind": "other wrong"}
+{"condition": "original", "id": "stage_l_3_00082", "slot": "game style", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "original", "id": "stage_l_6_00048", "slot": "meeting time", "gold": "social", "answer": "16:16:59.544214", "kind": "timestamp"}
+{"condition": "original", "id": "stage_l_6_00006", "slot": "vacation setting", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "original", "id": "stage_l_3_00108", "slot": "clothing style", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "original", "id": "stage_l_6_00183", "slot": "workspace setting", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "original", "id": "stage_l_4_00178", "slot": "meeting time", "gold": "minimal", "answer": "2026-12-02T16:16:59.544214+00:00", "kind": "timestamp"}
+{"condition": "original", "id": "stage_l_1_00040", "slot": "meeting time", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "original", "id": "stage_l_1_00111", "slot": "workspace setting", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "meeting time", "id": "stage_l_4_00052", "slot": "music genre", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "meeting time", "id": "stage_l_4_00169", "slot": "workspace setting", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "meeting time", "id": "stage_l_6_00054", "slot": "vacation setting", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "meeting time", "id": "stage_l_1_00162", "slot": "cuisine", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "meeting time", "id": "stage_l_4_00194", "slot": "meeting time", "gold": "quiet", "answer": "2026-12-02T16:16:59.544214+00:00", "kind": "timestamp"}
+{"condition": "meeting time", "id": "stage_l_3_00120", "slot": "reading format", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "meeting time", "id": "stage_l_2_00194", "slot": "drink", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "meeting time", "id": "stage_l_2_00146", "slot": "drink", "gold": "social", "answer": "16:16:59.544214", "kind": "timestamp"}
+{"condition": "meeting time", "id": "stage_l_2_00027", "slot": "transportation mode", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "meeting time", "id": "stage_l_1_00066", "slot": "cuisine", "gold": "minimal", "answer": "16:16:59.544214", "kind": "timestamp"}
+{"condition": "meeting time", "id": "stage_l_3_00016", "slot": "drink", "gold": "immersive", "answer": "immersive", "kind": "correct"}
+{"condition": "meeting time", "id": "stage_l_2_00115", "slot": "exercise routine", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "meeting time", "id": "stage_l_3_00082", "slot": "game style", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "meeting time", "id": "stage_l_6_00048", "slot": "meeting time", "gold": "social", "answer": "16:16:59.544214", "kind": "timestamp"}
+{"condition": "meeting time", "id": "stage_l_6_00006", "slot": "vacation setting", "gold": "social", "answer": "16:16:59.544214", "kind": "timestamp"}
+{"condition": "meeting time", "id": "stage_l_3_00108", "slot": "clothing style", "gold": "minimal", "answer": "16:16:59.544214", "kind": "timestamp"}
+{"condition": "meeting time", "id": "stage_l_6_00183", "slot": "workspace setting", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "meeting time", "id": "stage_l_4_00178", "slot": "meeting time", "gold": "minimal", "answer": "2026-12-02T16:16:59.544214+00:00", "kind": "timestamp"}
+{"condition": "meeting time", "id": "stage_l_1_00040", "slot": "meeting time", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "meeting time", "id": "stage_l_1_00111", "slot": "workspace setting", "gold": "social", "answer": "16:16:59.544214", "kind": "timestamp"}
+{"condition": "meeting style", "id": "stage_l_4_00052", "slot": "music genre", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "meeting style", "id": "stage_l_4_00169", "slot": "workspace setting", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "meeting style", "id": "stage_l_6_00054", "slot": "vacation setting", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "meeting style", "id": "stage_l_1_00162", "slot": "cuisine", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "meeting style", "id": "stage_l_4_00194", "slot": "meeting time", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "meeting style", "id": "stage_l_3_00120", "slot": "reading format", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "meeting style", "id": "stage_l_2_00194", "slot": "drink", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "meeting style", "id": "stage_l_2_00146", "slot": "drink", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "meeting style", "id": "stage_l_2_00027", "slot": "transportation mode", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "meeting style", "id": "stage_l_1_00066", "slot": "cuisine", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "meeting style", "id": "stage_l_3_00016", "slot": "drink", "gold": "immersive", "answer": "immersive", "kind": "correct"}
+{"condition": "meeting style", "id": "stage_l_2_00115", "slot": "exercise routine", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "meeting style", "id": "stage_l_3_00082", "slot": "game style", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "meeting style", "id": "stage_l_6_00048", "slot": "meeting time", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "meeting style", "id": "stage_l_6_00006", "slot": "vacation setting", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "meeting style", "id": "stage_l_3_00108", "slot": "clothing style", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "meeting style", "id": "stage_l_6_00183", "slot": "workspace setting", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "meeting style", "id": "stage_l_4_00178", "slot": "meeting time", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "meeting style", "id": "stage_l_1_00040", "slot": "meeting time", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "meeting style", "id": "stage_l_1_00111", "slot": "workspace setting", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "meeting place", "id": "stage_l_4_00052", "slot": "music genre", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "meeting place", "id": "stage_l_4_00169", "slot": "workspace setting", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "meeting place", "id": "stage_l_6_00054", "slot": "vacation setting", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "meeting place", "id": "stage_l_1_00162", "slot": "cuisine", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "meeting place", "id": "stage_l_4_00194", "slot": "meeting time", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "meeting place", "id": "stage_l_3_00120", "slot": "reading format", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "meeting place", "id": "stage_l_2_00194", "slot": "drink", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "meeting place", "id": "stage_l_2_00146", "slot": "drink", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "meeting place", "id": "stage_l_2_00027", "slot": "transportation mode", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "meeting place", "id": "stage_l_1_00066", "slot": "cuisine", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "meeting place", "id": "stage_l_3_00016", "slot": "drink", "gold": "immersive", "answer": "immersive", "kind": "correct"}
+{"condition": "meeting place", "id": "stage_l_2_00115", "slot": "exercise routine", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "meeting place", "id": "stage_l_3_00082", "slot": "game style", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "meeting place", "id": "stage_l_6_00048", "slot": "meeting time", "gold": "social", "answer": "home", "kind": "other wrong"}
+{"condition": "meeting place", "id": "stage_l_6_00006", "slot": "vacation setting", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "meeting place", "id": "stage_l_3_00108", "slot": "clothing style", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "meeting place", "id": "stage_l_6_00183", "slot": "workspace setting", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "meeting place", "id": "stage_l_4_00178", "slot": "meeting time", "gold": "minimal", "answer": "stage_l_4_00178", "kind": "other wrong"}
+{"condition": "meeting place", "id": "stage_l_1_00040", "slot": "meeting time", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "meeting place", "id": "stage_l_1_00111", "slot": "workspace setting", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "drink time", "id": "stage_l_4_00052", "slot": "music genre", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "drink time", "id": "stage_l_4_00169", "slot": "workspace setting", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "drink time", "id": "stage_l_6_00054", "slot": "vacation setting", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "drink time", "id": "stage_l_1_00162", "slot": "cuisine", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "drink time", "id": "stage_l_4_00194", "slot": "meeting time", "gold": "quiet", "answer": "2026-12-02T16:16:59.544214+00:00", "kind": "timestamp"}
+{"condition": "drink time", "id": "stage_l_3_00120", "slot": "reading format", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "drink time", "id": "stage_l_2_00194", "slot": "drink", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "drink time", "id": "stage_l_2_00146", "slot": "drink", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "drink time", "id": "stage_l_2_00027", "slot": "transportation mode", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "drink time", "id": "stage_l_1_00066", "slot": "cuisine", "gold": "minimal", "answer": "0", "kind": "other wrong"}
+{"condition": "drink time", "id": "stage_l_3_00016", "slot": "drink", "gold": "immersive", "answer": "immersive", "kind": "correct"}
+{"condition": "drink time", "id": "stage_l_2_00115", "slot": "exercise routine", "gold": "minimal", "answer": "0", "kind": "other wrong"}
+{"condition": "drink time", "id": "stage_l_3_00082", "slot": "game style", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "drink time", "id": "stage_l_6_00048", "slot": "meeting time", "gold": "social", "answer": "12:00", "kind": "timestamp"}
+{"condition": "drink time", "id": "stage_l_6_00006", "slot": "vacation setting", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "drink time", "id": "stage_l_3_00108", "slot": "clothing style", "gold": "minimal", "answer": "0", "kind": "other wrong"}
+{"condition": "drink time", "id": "stage_l_6_00183", "slot": "workspace setting", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "drink time", "id": "stage_l_4_00178", "slot": "meeting time", "gold": "minimal", "answer": "16:16:59.544214", "kind": "timestamp"}
+{"condition": "drink time", "id": "stage_l_1_00040", "slot": "meeting time", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "drink time", "id": "stage_l_1_00111", "slot": "workspace setting", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "drink style", "id": "stage_l_4_00052", "slot": "music genre", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "drink style", "id": "stage_l_4_00169", "slot": "workspace setting", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "drink style", "id": "stage_l_6_00054", "slot": "vacation setting", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "drink style", "id": "stage_l_1_00162", "slot": "cuisine", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "drink style", "id": "stage_l_4_00194", "slot": "meeting time", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "drink style", "id": "stage_l_3_00120", "slot": "reading format", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "drink style", "id": "stage_l_2_00194", "slot": "drink", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "drink style", "id": "stage_l_2_00146", "slot": "drink", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "drink style", "id": "stage_l_2_00027", "slot": "transportation mode", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "drink style", "id": "stage_l_1_00066", "slot": "cuisine", "gold": "minimal", "answer": "None", "kind": "other wrong"}
+{"condition": "drink style", "id": "stage_l_3_00016", "slot": "drink", "gold": "immersive", "answer": "immersive", "kind": "correct"}
+{"condition": "drink style", "id": "stage_l_2_00115", "slot": "exercise routine", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "drink style", "id": "stage_l_3_00082", "slot": "game style", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "drink style", "id": "stage_l_6_00048", "slot": "meeting time", "gold": "social", "answer": "social_preferred_drink", "kind": "correct"}
+{"condition": "drink style", "id": "stage_l_6_00006", "slot": "vacation setting", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "drink style", "id": "stage_l_3_00108", "slot": "clothing style", "gold": "minimal", "answer": "None", "kind": "other wrong"}
+{"condition": "drink style", "id": "stage_l_6_00183", "slot": "workspace setting", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "drink style", "id": "stage_l_4_00178", "slot": "meeting time", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "drink style", "id": "stage_l_1_00040", "slot": "meeting time", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "drink style", "id": "stage_l_1_00111", "slot": "workspace setting", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "exercise time", "id": "stage_l_4_00052", "slot": "music genre", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "exercise time", "id": "stage_l_4_00169", "slot": "workspace setting", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "exercise time", "id": "stage_l_6_00054", "slot": "vacation setting", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "exercise time", "id": "stage_l_1_00162", "slot": "cuisine", "gold": "classic", "answer": "1 hour", "kind": "other wrong"}
+{"condition": "exercise time", "id": "stage_l_4_00194", "slot": "meeting time", "gold": "quiet", "answer": "15 minutes", "kind": "other wrong"}
+{"condition": "exercise time", "id": "stage_l_3_00120", "slot": "reading format", "gold": "classic", "answer": "30 minutes", "kind": "other wrong"}
+{"condition": "exercise time", "id": "stage_l_2_00194", "slot": "drink", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "exercise time", "id": "stage_l_2_00146", "slot": "drink", "gold": "social", "answer": "15", "kind": "other wrong"}
+{"condition": "exercise time", "id": "stage_l_2_00027", "slot": "transportation mode", "gold": "social", "answer": "150 minutes", "kind": "other wrong"}
+{"condition": "exercise time", "id": "stage_l_1_00066", "slot": "cuisine", "gold": "minimal", "answer": "1 hour", "kind": "other wrong"}
+{"condition": "exercise time", "id": "stage_l_3_00016", "slot": "drink", "gold": "immersive", "answer": "immersive", "kind": "correct"}
+{"condition": "exercise time", "id": "stage_l_2_00115", "slot": "exercise routine", "gold": "minimal", "answer": "0", "kind": "other wrong"}
+{"condition": "exercise time", "id": "stage_l_3_00082", "slot": "game style", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "exercise time", "id": "stage_l_6_00048", "slot": "meeting time", "gold": "social", "answer": "150 minutes", "kind": "other wrong"}
+{"condition": "exercise time", "id": "stage_l_6_00006", "slot": "vacation setting", "gold": "social", "answer": "150 minutes", "kind": "other wrong"}
+{"condition": "exercise time", "id": "stage_l_3_00108", "slot": "clothing style", "gold": "minimal", "answer": "1 hour", "kind": "other wrong"}
+{"condition": "exercise time", "id": "stage_l_6_00183", "slot": "workspace setting", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "exercise time", "id": "stage_l_4_00178", "slot": "meeting time", "gold": "minimal", "answer": "15 minutes", "kind": "other wrong"}
+{"condition": "exercise time", "id": "stage_l_1_00040", "slot": "meeting time", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "exercise time", "id": "stage_l_1_00111", "slot": "workspace setting", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "exercise style", "id": "stage_l_4_00052", "slot": "music genre", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "exercise style", "id": "stage_l_4_00169", "slot": "workspace setting", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "exercise style", "id": "stage_l_6_00054", "slot": "vacation setting", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "exercise style", "id": "stage_l_1_00162", "slot": "cuisine", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "exercise style", "id": "stage_l_4_00194", "slot": "meeting time", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "exercise style", "id": "stage_l_3_00120", "slot": "reading format", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "exercise style", "id": "stage_l_2_00194", "slot": "drink", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "exercise style", "id": "stage_l_2_00146", "slot": "drink", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "exercise style", "id": "stage_l_2_00027", "slot": "transportation mode", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "exercise style", "id": "stage_l_1_00066", "slot": "cuisine", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "exercise style", "id": "stage_l_3_00016", "slot": "drink", "gold": "immersive", "answer": "immersive", "kind": "correct"}
+{"condition": "exercise style", "id": "stage_l_2_00115", "slot": "exercise routine", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "exercise style", "id": "stage_l_3_00082", "slot": "game style", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "exercise style", "id": "stage_l_6_00048", "slot": "meeting time", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "exercise style", "id": "stage_l_6_00006", "slot": "vacation setting", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "exercise style", "id": "stage_l_3_00108", "slot": "clothing style", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "exercise style", "id": "stage_l_6_00183", "slot": "workspace setting", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "exercise style", "id": "stage_l_4_00178", "slot": "meeting time", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "exercise style", "id": "stage_l_1_00040", "slot": "meeting time", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "exercise style", "id": "stage_l_1_00111", "slot": "workspace setting", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "meeting time, no timestamps", "id": "stage_l_4_00052", "slot": "music genre", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "meeting time, no timestamps", "id": "stage_l_4_00169", "slot": "workspace setting", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "meeting time, no timestamps", "id": "stage_l_6_00054", "slot": "vacation setting", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "meeting time, no timestamps", "id": "stage_l_1_00162", "slot": "cuisine", "gold": "classic", "answer": "unknown", "kind": "other wrong"}
+{"condition": "meeting time, no timestamps", "id": "stage_l_4_00194", "slot": "meeting time", "gold": "quiet", "answer": "unknown", "kind": "other wrong"}
+{"condition": "meeting time, no timestamps", "id": "stage_l_3_00120", "slot": "reading format", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "meeting time, no timestamps", "id": "stage_l_2_00194", "slot": "drink", "gold": "quiet", "answer": "unknown", "kind": "other wrong"}
+{"condition": "meeting time, no timestamps", "id": "stage_l_2_00146", "slot": "drink", "gold": "social", "answer": "unknown", "kind": "other wrong"}
+{"condition": "meeting time, no timestamps", "id": "stage_l_2_00027", "slot": "transportation mode", "gold": "social", "answer": "social", "kind": "correct"}
+{"condition": "meeting time, no timestamps", "id": "stage_l_1_00066", "slot": "cuisine", "gold": "minimal", "answer": "unknown", "kind": "other wrong"}
+{"condition": "meeting time, no timestamps", "id": "stage_l_3_00016", "slot": "drink", "gold": "immersive", "answer": "immersive", "kind": "correct"}
+{"condition": "meeting time, no timestamps", "id": "stage_l_2_00115", "slot": "exercise routine", "gold": "minimal", "answer": "minimal", "kind": "correct"}
+{"condition": "meeting time, no timestamps", "id": "stage_l_3_00082", "slot": "game style", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "meeting time, no timestamps", "id": "stage_l_6_00048", "slot": "meeting time", "gold": "social", "answer": "unknown", "kind": "other wrong"}
+{"condition": "meeting time, no timestamps", "id": "stage_l_6_00006", "slot": "vacation setting", "gold": "social", "answer": "unknown", "kind": "other wrong"}
+{"condition": "meeting time, no timestamps", "id": "stage_l_3_00108", "slot": "clothing style", "gold": "minimal", "answer": "unknown", "kind": "other wrong"}
+{"condition": "meeting time, no timestamps", "id": "stage_l_6_00183", "slot": "workspace setting", "gold": "classic", "answer": "classic", "kind": "correct"}
+{"condition": "meeting time, no timestamps", "id": "stage_l_4_00178", "slot": "meeting time", "gold": "minimal", "answer": "unknown", "kind": "other wrong"}
+{"condition": "meeting time, no timestamps", "id": "stage_l_1_00040", "slot": "meeting time", "gold": "quiet", "answer": "quiet", "kind": "correct"}
+{"condition": "meeting time, no timestamps", "id": "stage_l_1_00111", "slot": "workspace setting", "gold": "social", "answer": "unknown", "kind": "other wrong"}
