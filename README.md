@@ -29,6 +29,15 @@ Each phase ends with an invention sprint: find a failure in my own build, measur
 |---|---|---|
 | 1 | [Boosting on noisy labels](inventions/01-noisy-label-boosting/) | Persistence-tightened clipping cuts test RMSE 37–52% vs plain boosting at 20% bad labels, but tuned Huber still beats it by 5–16%. Neighbour-relative clipping was the only method that kept a real rare group intact (pocket error 5.2 vs 13.6 for Huber). |
 
+## Research pilots
+
+Small, quick experiments on language models. These are separate from the hand-written builds above: they were coded and run with an AI assistant, and each page says so.
+
+| Pilot | Question | Result |
+|---|---|---|
+| [Instruction fade](pilots/instruction-fade/) | Does a small model forget an early rule suddenly? | A yes/no score halves between 6 and 12 unrelated exchanges (39/40 to 19/40), but the underlying probability slides from 0.66 to 0.45 and never reaches the no-rule level of about 0 |
+| [Hidden states and failures](pilots/hidden-state-failures/) | Do a model's hidden states show why its code fails? | No evidence of it: a control using only the task prompt predicted failure just as well (AUC 0.68 both) |
+
 ## Run
 
 ```bash
