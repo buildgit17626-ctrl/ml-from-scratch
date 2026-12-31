@@ -39,6 +39,14 @@ Small, quick experiments on language models. These are separate from the hand-wr
 | [One-word trap](pilots/time-word-trap/) | Why did a model answer with a timestamp when the right fact was in its note? | The word "time" looks like the trigger: 20/20 correct with "meeting style", 12/20 with "meeting time", same notes |
 | [Hidden states and failures](pilots/hidden-state-failures/) | Do a model's hidden states show why its code fails? | No evidence of it: a control using only the task prompt predicted failure just as well (AUC 0.68 both) |
 
+## Quantum computing
+
+Separate from the hand-written builds above: this one was written with the help of an AI assistant, and its page says so.
+
+| Project | Question | Result |
+|---|---|---|
+| [Clifford+T simulator](quantum/clifford-t-simulator/) (C++) | How much more work does one extra T gate cost an ordinary computer? | Matches exact answers on 2,320 random circuits. Samples grow by 1.168 times per T gate (theory 1.172), and running time by about 1.2 times |
+
 ## Run
 
 ```bash
